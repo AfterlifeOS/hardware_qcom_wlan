@@ -69,9 +69,7 @@ wifi_error  wifi_get_cached_scan_results(wifi_interface_handle iface,
         return WIFI_ERROR_UNKNOWN;
     }
 
-    if (!(info->supported_feature_set & WIFI_FEATURE_CACHED_SCAN_RESULTS)){
-        ALOGE("%s: Wifi Cached Scan Result not supported by driver",
-           __FUNCTION__);
+    if (!(info->supported_feature_set & WIFI_FEATURE_CACHED_SCAN_RESULTS)) {
         return WIFI_ERROR_NOT_SUPPORTED;
     }
 
